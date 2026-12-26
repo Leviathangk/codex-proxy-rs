@@ -49,7 +49,7 @@ description: Codex Proxy RS 的需求评估、排障、开发、代码审查与�
 
 | 领域或操作 | 必读规范与检查 |
 | --- | --- |
-| 页面、组件、界面文案、样式、交互，或 `frontend/`、`modules/ui/`、插件前端、`.vue` | [前端流程](references/frontend.md)，按改动选择规范与运行验证 |
+| 页面、组件、界面文案、样式、交互，或 `frontend/`、`modules/ui/`、插件前端、`.vue` | [前端流程](references/frontend.md)。界面改动先确定项目内的设计参照和复用方式，验收时对照实际页面检查差异 |
 | 新增、补齐、对齐、修复或审查 `modules/ui/` 组件，含批量新增和公开子组件 | 按[组件库开发与验收](references/frontend.md#组件库开发与验收)逐项对照目标 API、库内同类实现与真实示例，核对入口、样式、文档和测试 |
 | 新增、移动或审查组件库文件及共享实现 | 按[组件库目录检查](references/frontend.md#组件库目录检查)核对文件归属、公开入口和按需导入 |
 | 新增、修改或审查 UI 组件页、示例和公开 API | 按[组件文档格式](../../../modules/ui/playground/guide/conventions.md#组件文档格式)核对一句话简介、分组件 API 表格与 CSS 类名表，按[组件文档检查](references/frontend.md#组件文档检查)验收 |
